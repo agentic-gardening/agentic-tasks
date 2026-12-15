@@ -10,5 +10,6 @@
   "[dep] globals -> 17.14.0": 28,
   "[dep] semver -> 7.8.6": 30,
   "[dep] inversify -> 8.3.0": 32,
-  "[dep] eslint-plugin-unicorn -> 81": 35
+  "[dep] eslint-plugin-unicorn -> 81": 35,
+  "[dep] eslint-plugin-sonarjs -> 4.2.3": 38
 }
