@@ -12,5 +12,6 @@
   "[dep] inversify -> 8.3.0": 32,
   "[dep] eslint-plugin-unicorn -> 81": 35,
   "[dep] eslint-plugin-sonarjs -> 4.2.3": 38,
-  "[dep] eslint-import-resolver-typescript -> 4.4.6": 41
+  "[dep] eslint-import-resolver-typescript -> 4.4.6": 41,
+  "[dep] inversify -> 8.3.1": 43
 }
